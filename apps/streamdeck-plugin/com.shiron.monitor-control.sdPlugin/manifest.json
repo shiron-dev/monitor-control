@@ -1,0 +1,54 @@
+{
+  "Actions": [
+    {
+      "Name": "Adjust Brightness",
+      "UUID": "com.shiron.monitor-control.adjust-brightness",
+      "Icon": "imgs/actions/adjust-brightness",
+      "States": [
+        {
+          "Image": "imgs/actions/adjust-brightness",
+          "TitleAlignment": "middle",
+          "FontSize": "14"
+        }
+      ],
+      "Tooltip": "Adjust monitor brightness through the local monitor host.",
+      "PropertyInspectorPath": "ui/adjust-brightness.html",
+      "Controllers": ["Encoder", "Keypad"],
+      "Encoder": {
+        "layout": "$B1",
+        "Icon": "imgs/actions/adjust-brightness",
+        "TriggerDescription": {
+          "Push": "Increase brightness",
+          "Rotate": "Adjust brightness"
+        }
+      }
+    }
+  ],
+  "Author": "shiron",
+  "CodePath": "bin/plugin.js",
+  "Description": "Stream Deck+ controls for the Monitor Control local host.",
+  "Name": "Monitor Control",
+  "Icon": "imgs/plugin",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "URL": "https://docs.elgato.com/streamdeck/sdk/introduction/getting-started/",
+  "UUID": "com.shiron.monitor-control",
+  "Version": "0.1.0",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    }
+  ],
+  "Category": "Utility",
+  "CategoryIcon": "imgs/category"
+}
