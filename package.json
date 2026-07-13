@@ -1,0 +1,14 @@
+{
+  "name": "monitor-control",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/desktop-ui",
+    "apps/streamdeck-plugin",
+    "packages/core/typescript"
+  ],
+  "scripts": {
+    "desktop:dev": "npm --workspace apps/desktop-ui run dev",
+    "desktop:build": "npm --workspace apps/desktop-ui run build"
+  }
+}

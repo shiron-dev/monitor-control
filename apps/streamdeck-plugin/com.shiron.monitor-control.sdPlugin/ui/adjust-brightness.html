@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monitor Control</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 16px;
+        font-family: "Segoe UI", sans-serif;
+        background: #111827;
+        color: #f3f4f6;
+      }
+
+      label {
+        display: grid;
+        gap: 6px;
+        margin-bottom: 12px;
+      }
+
+      input, select, button {
+        font: inherit;
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid #374151;
+        background: #1f2937;
+        color: inherit;
+      }
+
+      .row {
+        display: flex;
+        gap: 8px;
+      }
+
+      .row input {
+        flex: 1;
+      }
+
+      .status {
+        min-height: 18px;
+        margin: 0 0 12px;
+        color: #9ca3af;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <label>
+      Base URL
+      <span class="row">
+        <input id="baseUrl" value="http://127.0.0.1:45683" />
+        <button id="refresh" type="button">Refresh</button>
+      </span>
+    </label>
+    <label>
+      Monitor
+      <select id="monitorId">
+        <option value="">All displays</option>
+      </select>
+    </label>
+    <p id="status" class="status"></p>
+    <button id="save" type="button">Save</button>
+    <script src="adjust-brightness.js"></script>
+  </body>
+</html>
